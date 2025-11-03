@@ -1,0 +1,125 @@
+.auth-page {
+  /* Background setup */
+  --background: linear-gradient(180deg, #fff8f1 0%, #f7ede2 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%; /* ensures full-screen centering */
+  padding: 20px; /* some breathing room for small screens */
+
+  /* Container (card) */
+  .auth-container {
+    width: 90%;
+    max-width: 380px;
+    background: rgba(255, 255, 255, 0.9);
+    text-align: center;
+    padding: 35px 25px;
+    border-radius: 20px;
+    box-shadow: 0 6px 25px rgba(92, 64, 51, 0.15);
+    backdrop-filter: blur(6px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  /* Coffee logo */
+  .logo {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 20px;
+    box-shadow: 0 0 15px rgba(181, 101, 29, 0.25);
+  }
+
+  /* Title and subtitle */
+  h1 {
+    color: #5c4033;
+    font-weight: 700;
+    font-size: 1.8rem;
+    margin-bottom: 5px;
+  }
+
+  .subtitle {
+    color: #7b5e52;
+    font-size: 1rem;
+    margin-bottom: 25px;
+  }
+
+  /* Input styling */
+  .input-item {
+    width: 100%;
+    margin-bottom: 15px;
+    border-radius: 12px;
+    background: #fff3eb;
+    --highlight-color-focused: #b5651d;
+    --background: transparent;
+    --min-height: 45px;
+  }
+
+  ion-input {
+    --padding-start: 15px;
+    --padding-end: 15px;
+    color: #5c4033;
+    font-size: 1rem;
+  }
+
+  /* Login/Signup button */
+  .auth-btn {
+    --background: #b5651d;
+    --border-radius: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-top: 15px;
+    width: 100%;
+    height: 45px;
+    box-shadow: 0 4px 10px rgba(181, 101, 29, 0.3);
+  }
+
+  /* Signup/Login switch link */
+  .switch-link {
+    margin-top: 25px;
+    font-size: 0.95rem;
+    color: #7b5e52;
+
+    a {
+      color: #b5651d;
+      font-weight: 600;
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+
+    a:hover {
+      color: #8b4513;
+    }
+  }
+
+
+  ion-content.auth-page {
+  --background: #fffaf7;
+}
+
+.auth-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+
+  /* Responsive tweak */
+  @media (max-height: 700px) {
+    align-items: flex-start;
+    padding-top: 40px;
+
+   .auth-container {
+    width: 90%;
+    max-width: 380px;
+    text-align: center;
+    padding: 30px 20px;
+    background: #ffffffcc;
+    border-radius: 20px;
+    box-shadow: 0 4px 20px rgba(92, 64, 51, 0.1);
+  }
+    }
+}

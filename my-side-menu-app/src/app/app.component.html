@@ -1,0 +1,86 @@
+  <ion-app>
+    <ion-split-pane contentId="main-content" when="false">
+      <!-- Side Menu -->
+      <ion-menu contentId="main-content" type="overlay">
+        <ion-header>
+          <ion-toolbar color="primary">
+            <ion-title>CoffeeHub</ion-title>
+          </ion-toolbar>
+        </ion-header>
+
+        <ion-content>
+          <!-- Brand/User card -->
+          <div class="menu-hero">
+            <div class="menu-hero__avatar">
+              <img src="assets/icon/coffee_icon.jpg" alt="CoffeeHub" />
+            </div>
+            <div class="menu-hero__text">
+              <h3>Welcome</h3>
+              <p>Fresh brews. Cozy vibes.</p>
+            </div>
+          </div>
+
+          <ion-list class="menu-list">
+            <!-- Home -->
+            <ion-menu-toggle auto-hide="true">
+              <ion-item class="menu-item" routerLink="/home" routerDirection="root" routerLinkActive="active-item" [routerLinkActiveOptions]="{ exact: true }">
+                <ion-icon name="home-outline" slot="start"></ion-icon>
+                <ion-label>Home</ion-label>
+              </ion-item>
+            </ion-menu-toggle>
+
+            <ion-menu-toggle auto-hide="true">
+              <ion-item class="menu-item"routerLink="/menu" routerDirection="root" routerLinkActive="active-item" [routerLinkActiveOptions]="{ exact: true }">
+                  <ion-icon name="home-outline" slot="start"></ion-icon>
+                  <ion-label>Menu</ion-label>
+                </ion-item>
+            </ion-menu-toggle>
+          
+            <!-- Profile -->
+            <ion-menu-toggle auto-hide="true">
+              <ion-item class="menu-item" routerLink="/profile" routerDirection="root" routerLinkActive="active-item" [routerLinkActiveOptions]="{ exact: true }">
+                <ion-icon name="person-outline" slot="start"></ion-icon>
+                <ion-label>Profile</ion-label>
+              </ion-item>
+            </ion-menu-toggle>
+
+            <ion-item-divider class="menu-divider"></ion-item-divider>
+
+            <ion-menu-toggle auto-hide="true">
+              <ion-item class="menu-item" routerLink="" routerDirection="root" routerLinkActive="active-item" [routerLinkActiveOptions]="{ exact: true }">
+                <ion-icon name="information-circle-outline" slot="start"></ion-icon>
+                <ion-label>Contact Us</ion-label>
+              </ion-item>
+            </ion-menu-toggle>
+
+
+            <!-- About -->
+            <ion-menu-toggle auto-hide="true">
+              <ion-item class="menu-item" routerLink="/about" routerDirection="root" routerLinkActive="active-item" [routerLinkActiveOptions]="{ exact: true }">
+                <ion-icon name="information-circle-outline" slot="start"></ion-icon>
+                <ion-label>About CoffeeHub</ion-label>
+              </ion-item>
+            </ion-menu-toggle>
+
+            <!-- Developers -->
+            <ion-menu-toggle auto-hide="true">
+              <ion-item class="menu-item" routerLink="/developers" routerDirection="root" routerLinkActive="active-item" [routerLinkActiveOptions]="{ exact: true }">
+                <ion-icon name="people-outline" slot="start"></ion-icon>
+                <ion-label>Developers</ion-label>
+              </ion-item>
+            </ion-menu-toggle>
+          </ion-list>
+
+          <div class="menu-footer">
+            <ion-icon name="cafe-outline"></ion-icon>
+            <span>Powered by CoffeeHub</span>
+          </div>
+        </ion-content>
+      </ion-menu>
+
+      <!-- Main Content -->
+      <div class="ion-page" id="main-content">
+        <ion-router-outlet></ion-router-outlet> 
+      </div>
+    </ion-split-pane>
+  </ion-app>

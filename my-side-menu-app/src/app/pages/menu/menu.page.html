@@ -1,0 +1,40 @@
+
+
+<ion-header>
+  <app-header></app-header>
+  
+  <ion-toolbar class="category-toolbar">
+    <ion-segment scrollable value="{{ activeCategory.id }}">
+      <ion-segment-button
+        *ngFor="let category of categories"
+        [value]="category.id"
+        (click)="changeCategory(category)">
+        {{ category.name }}
+      </ion-segment-button>
+    </ion-segment>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="menu-content">
+  <div class="category-header">
+    <h2>{{ activeCategory.name }}</h2>
+    <p>{{ activeCategory.description }}</p>
+  </div>
+
+  <div class="drink-grid">
+    <ion-card *ngFor="let drink of activeCategory.drinks" class="drink-card">
+      <img [src]="drink.img" alt="{{ drink.name }}" />
+      <ion-card-header>
+        <ion-card-title>{{ drink.name }}</ion-card-title>
+        <ion-card-subtitle class="price">₱{{ drink.price }}</ion-card-subtitle>
+
+      </ion-card-header>
+      <ion-card-content>
+        <p class="drink-desc">{{ drink.desc }}</p>
+        <ion-button expand="block" size="small" color="primary" (click)="addToCart(drink)">
+          Add to Cart
+        </ion-button>
+      </ion-card-content>
+    </ion-card>
+  </div>
+</ion-content>  

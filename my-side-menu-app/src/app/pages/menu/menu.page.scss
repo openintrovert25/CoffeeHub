@@ -1,0 +1,111 @@
+.menu-container {
+  padding: 1rem;
+  background-color: #fff8f5;
+}
+
+.category-nav {
+  display: flex;
+  gap: 0.5rem;
+  overflow-x: auto;
+  padding: 0.5rem 0;
+  margin-bottom: 1rem;
+  scrollbar-width: none;
+}
+
+.category-nav button {
+  border: none;
+  background: #fff;
+  color: #5c3a1e;
+  border-radius: 20px;
+  padding: 0.5rem 1rem;
+  font-weight: 500;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.category-nav button.active {
+  background: #5c3a1e;
+  color: #fff;
+}
+
+.drink-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.drink-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* makes button align bottom */
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+  overflow: hidden;
+  height: 100%;
+  text-align: center;
+  padding-bottom: 1rem;
+  transition: transform 0.2s;
+   img {
+    border-radius: 10px;
+  }
+   ion-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .price {
+    font-weight: 600;
+    color: #b8860b; /* goldish color */
+  }
+}
+
+.drink-card:hover {
+  transform: translateY(-4px);
+}
+
+.drink-card img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+}
+
+.drink-info {
+  flex: 1; /* pushes button down */
+  padding: 0.8rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.drink-name {
+  font-weight: 600;
+  color: #5c3a1e;
+  margin: 0.3rem 0;
+}
+
+.drink-desc {
+  font-size: 0.9rem;
+  color: #6a4e2c;
+  flex-grow: 1; /* keeps consistent spacing */
+  margin-bottom: 1rem;
+}
+
+.add-to-cart {
+  background-color: #5c3a1e;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 0.6rem 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  width: 80%;
+  align-self: center;
+  transition: background 0.3s;
+}
+
+.add-to-cart:hover {
+  background-color: #7b4d24;
+}

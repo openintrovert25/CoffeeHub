@@ -1,0 +1,60 @@
+<app-header></app-header>
+<ion-content class="home-fold">
+  <div class="fold">
+    <!-- LEFT SIDE: Poster + Info Card -->
+    <div class="fold-left">
+      <div class="poster">
+        
+        <img src="assets/icon/coffee_icon.jpg" alt="Coffee icon" />
+        <h2 class="poster-title">CoffeeHub</h2>
+      </div>
+      <ion-card class="info-card">
+        <ion-card-header>
+          <ion-card-title>Open Today</ion-card-title>
+          <ion-card-subtitle>7:00 AM – 9:00 PM</ion-card-subtitle>
+        </ion-card-header>
+        <ion-card-content>123 Brew St, City Center</ion-card-content>
+      </ion-card>
+    </div>
+
+    <!-- RIGHT SIDE: Popular Drinks -->
+    <div class="fold-right">
+      <h1>Discover Your Next Favorite Coffee</h1>
+      <p class="lead">
+        From classic espresso to seasonal specialties — crafted with care.
+      </p>
+      <div class="cta-row">
+        <ion-button color="primary" size="default" routerLink="/menu">Order Now</ion-button>
+        <ion-button fill="outline" color="primary" size="default" routerLink="/menu">
+          View Menu
+        </ion-button>
+      </div>
+
+      <!-- POPULAR DRINKS SECTION -->
+      <h2 class="section-title">Popular Drinks</h2>
+      <div class="drinks-grid">
+        <div class="drink-card" *ngFor="let drink of drinks">
+          <img class="drink-img" [src]="drink.img" [alt]="drink.name" />
+          <div class="drink-details">
+            <h3 class="drink-name">{{ drink.name }}</h3>
+            <p class="drink-desc">{{ drink.desc }}</p>
+            <div class="drink-bottom">
+              <span class="drink-price">
+                {{ drink.price | currency:'PHP':'symbol':'1.0-0' }}
+              </span>
+              <ion-button
+                color="primary"
+                size="small"
+                fill="solid"
+                expand="block"
+                (click)="addToCart(drink)"
+              >
+                Add to Cart
+              </ion-button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</ion-content>

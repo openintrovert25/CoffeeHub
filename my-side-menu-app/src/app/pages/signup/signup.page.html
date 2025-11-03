@@ -1,0 +1,28 @@
+<ion-content class="auth-page">
+  <div class="auth-wrapper">
+    <div class="auth-container">
+      <img src="assets/icon/coffee_icon.jpg" alt="CoffeeHub Logo" class="logo" />
+
+      <h1>Create an Account</h1>
+      <p class="subtitle">Join CoffeeHub and start your coffee journey ☕</p>
+
+      <ion-item lines="none" class="input-item">
+        <ion-input type="email" placeholder="Email" [(ngModel)]="email"></ion-input>
+      </ion-item>
+
+      <ion-item lines="none" class="input-item">
+        <ion-input type="password" placeholder="Password" [(ngModel)]="password"></ion-input>
+      </ion-item>
+      <ion-button expand="block" color="primary" class="auth-btn" (click)="signup()">
+        Sign Up
+      </ion-button>
+
+      <p class="switch-link">
+        Already have an account?
+        <ion-button fill="clear" color="tertiary" (click)="goToLogin()">
+          Log in
+        </ion-button>
+      </p>
+    </div>
+  </div>
+</ion-content>

@@ -1,0 +1,54 @@
+// CoffeeHub Theme - warm coffee-inspired palette
+
+:root {
+  /* Primary: coffee brown */
+  --ion-color-primary: #6b3e2e;
+  --ion-color-primary-rgb: 107, 62, 46;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade: #5e3729;
+  --ion-color-primary-tint: #7a4f40;
+
+  /* Secondary: latte cream */
+  --ion-color-secondary: #d8bFA7;
+  --ion-color-secondary-rgb: 216, 191, 167;
+  --ion-color-secondary-contrast: #2b1a12;
+  --ion-color-secondary-contrast-rgb: 43, 26, 18;
+  --ion-color-secondary-shade: #c2ab96;
+  --ion-color-secondary-tint: #dfc9b4;
+
+  /* Tertiary: caramel */
+  --ion-color-tertiary: #c98a3f;
+  --ion-color-tertiary-rgb: 201, 138, 63;
+  --ion-color-tertiary-contrast: #2b1a12;
+  --ion-color-tertiary-contrast-rgb: 43, 26, 18;
+  --ion-color-tertiary-shade: #b17938;
+  --ion-color-tertiary-tint: #d09953;
+
+  /* Success/Warning/Danger tuned warmer */
+  --ion-color-success: #4caf50;
+  --ion-color-success-contrast: #ffffff;
+  --ion-color-warning: #f0a500;
+  --ion-color-warning-contrast: #2b1a12;
+  --ion-color-danger: #b00020;
+  --ion-color-danger-contrast: #ffffff;
+
+  /* Backgrounds */
+  --ion-background-color: #faf6f2;
+  --ion-text-color: #2b1a12;
+  --ion-card-background: #ffffff;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ion-color-primary: #8f5a46;
+    --ion-color-primary-rgb: 143, 90, 70;
+    --ion-color-primary-contrast: #ffffff;
+    --ion-color-secondary: #b89e86;
+    --ion-color-tertiary: #a8763a;
+
+    --ion-background-color: #191513;
+    --ion-text-color: #f1e9e4;
+    --ion-card-background: #211b19;
+  }
+}
